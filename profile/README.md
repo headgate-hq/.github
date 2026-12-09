@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Headgate: argument-level provenance gateway for AI agents" width="720">
+  <img src="https://raw.githubusercontent.com/headgate-hq/headgate/main/docs/assets/brand/headgate-card.svg" alt="Headgate: argument-level provenance gateway for AI agents" width="100%">
 </p>
 
 AI agents now read logs, tickets, and web pages, and then act on real infrastructure. That is also how they get hijacked: an instruction hidden in a log line looks exactly like legitimate work, and an allow-list cannot tell the difference.
