@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/headgate-hq/headgate/main/docs/assets/brand/headgate-card.svg" alt="Headgate: argument-level provenance gateway for AI agents" width="100%">
+  <a href="https://github.com/headgate-hq/headgate"><img src="headgate-profile.svg" alt="Headgate: know where every argument came from. An open-source gateway between AI agents and the tools they call over MCP. A trusted reference passes the gate and is allowed; a reference from a log line stops at the gate and needs a human approval." width="100%"></a>
 </p>
-
-AI agents now read logs, tickets, and web pages, and then act on real infrastructure. That is also how they get hijacked: an instruction hidden in a log line looks exactly like legitimate work, and an allow-list cannot tell the difference.
-
-**Headgate** sits between agents and the tools they call over MCP. For every action, it checks where each argument came from. Values from trusted sources go through. Values that originated in content an attacker could have written require a human approval that is bound to that exact action and revalidated immediately before it runs.
 
 ### Design principles
 
