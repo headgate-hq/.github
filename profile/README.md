@@ -10,7 +10,7 @@ AI agents now read logs, tickets, and web pages, and then act on real infrastruc
 
 ### Headgate in 90 seconds
 
-<!-- VIDEO: in the GitHub web editor, put the cursor on the empty line below, drag headgate-launch-v8-github.mp4 there, then delete this comment. -->
+https://github.com/user-attachments/assets/96f9a2f8-1171-413a-83ad-afe38c6527a3
 
 The film shows the planned design, with sound and English subtitles. There is no runnable release yet.
 
