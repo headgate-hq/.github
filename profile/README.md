@@ -8,6 +8,12 @@ AI agents now read logs, tickets, and web pages, and then act on real infrastruc
 
 **Headgate** sits between agents and the tools they call over MCP. For every action, it checks where each argument came from. Values from trusted sources go through. Values that came from content an attacker could have written need a human approval that is bound to that exact action and revalidated right before it runs.
 
+### Headgate in 90 seconds
+
+<!-- VIDEO: in the GitHub web editor, put the cursor on the empty line below, drag headgate-launch-v8-github.mp4 there, then delete this comment. -->
+
+The film shows the planned design, with sound and English subtitles. There is no runnable release yet.
+
 ### Design principles
 
 - **Provenance per argument.** Tools return opaque `ref:` handles, so the gateway knows the origin of every value it is asked to act on.
